@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keerthiga S | AI Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cursor" aria-hidden="true"><span>Keerthiga</span></div>
+<nav><a href="#home">KS</a><div><a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<main>
+<header id="home">
+  <div>
+    <h1>Keerthiga S</h1>
+    <h2>AI Engineer from Chennai</h2>
+    <p>AI and Data Science graduate. I build AI systems that help with real work, such as IT support.</p>
+    <a class="btn" href="#work">See my projects</a> <a class="btn line" href="resume.pdf" download>Download resume</a>
+  </div>
+  <img src="profile.jpg" alt="Keerthiga S">
+</header>
+
+<section id="about">
+  <h3>About me</h3>
+  <p><strong>I build AI that does real work.</strong> I’m Keerthiga S, an AI Engineer from Chennai with a B.Tech in Artificial Intelligence and Data Science. I’ve helped build, as part of a team, an IT support assistant that uses company documents and business tools, a team of AI agents that researches and checks reports, and a video system that spots people entering restricted areas. I’ve trained in agentic AI at Onesoft Technologies and worked on machine learning at Mindful AI. Now I’m looking for a team where I can build, learn fast and ship useful products.</p>
+  <div class="grid">
+    <article class="card"><h4>Advanced Agentic AI Intern</h4><p>Onesoft Technologies<br>June to August 2026<br><a href="certificates/onesoft.pdf" target="_blank">View certificate</a></p></article>
+    <article class="card"><h4>AI &amp; ML Developer Intern</h4><p>Mindful AI Technology<br>29 July to 28 August 2025<br><a href="certificates/mindful.jpg" target="_blank">View certificate</a></p></article>
+    <article class="card"><h4>2nd Prize</h4><p>SafeShield++ at a technical conference</p></article>
+  </div>
+</section>
+
+<section id="work">
+  <h3>Projects</h3>
+  <div class="grid two">
+    <article class="card"><video controls preload="none" poster="videos/enterprise.jpg" src="videos/enterprise.mp4"></video><h4>Enterprise IT Support AI</h4><p><strong>Team project.</strong> As a team, we built a mobile assistant that answers IT questions, looks up records and handles Jira tasks with human review.</p><small><strong>Tech:</strong> React Native, Expo, TypeScript, Python, FastAPI, LangGraph, LangChain, DeepSeek, Gemini, ChromaDB, PostgreSQL, MCP, Jira Cloud, JWT</small><details><summary>How it works</summary><p><strong>Problem:</strong> Employees wait on IT teams for routine questions and requests.</p><ol><li>An employee types a request in the mobile app.</li><li>An AI router picks one of three paths: company documents (RAG), employee database, or Jira tools.</li><li>Role levels decide who may run each action. Creating a project needs a higher level than creating a ticket.</li><li>Failed or denied requests go to a human admin for review.</li><li>A dashboard and history show past requests.</li></ol></details><a class="btn line" href="https://github.com/keerthi-2426/ai-powered-enterprise-it-support">View code</a></article>
+    <article class="card"><video controls preload="none" poster="videos/agentsphere.jpg" src="videos/agentsphere.mp4"></video><h4>AgentSphere</h4><p>A team of AI agents researches a topic, checks the findings and writes a report. A person reviews it before it is final.</p><small><strong>Tech:</strong> Python, LangGraph, Gemini, Tavily, SQLite, FastAPI, React</small><details><summary>How it works</summary><p><strong>Problem:</strong> Research reports take time, and AI answers can contain unsupported claims.</p><ol><li>A research agent searches the web.</li><li>An analysis agent studies the findings.</li><li>A verification agent checks the claims and can send work back, up to two times.</li><li>A person approves it or asks for changes.</li><li>Writer and quality agents produce and improve the final report.</li></ol></details><a class="btn line" href="https://github.com/keerthi-2426/AgentSphere">View code</a></article>
+    <article class="card"><video controls preload="none" poster="videos/ungal-nanban.jpg" src="videos/ungal-nanban.mp4"></video><h4>Ungal Nanban AI</h4><p>A chat and voice assistant that helps students find scholarships in Tamil and English.</p><small><strong>Tech:</strong> Chat and voice interface in Tamil and English</small><details><summary>How it works</summary><p><strong>Problem:</strong> Students may not know which scholarships they can apply for.</p><ol><li>The student types or speaks a question in Tamil or English.</li><li>The assistant replies and can read the answer aloud.</li><li>It shows schemes that may match the student.</li></ol></details></article>
+    <article class="card"><h4>SafeShield++</h4><p>Scans text before it is shared, flags personal data, source code and project ideas, and shows a risk level. Won 2nd Prize at a technical conference.<br><a href="certificates/confcall.jpg" target="_blank">View paper presentation certificate</a></p><small><strong>Tech:</strong> Python, FastAPI, Streamlit, sentence-transformers, pattern matching, Gemini</small><details><summary>How it works</summary><p><strong>Problem:</strong> People can paste private data into AI tools by mistake.</p><ol><li>The user pastes text before sharing it.</li><li>Pattern rules find items such as ID numbers, API keys, passwords and emails.</li><li>A language model compares project ideas by meaning.</li><li>It gives a risk level and replaces personal data with safe placeholders.</li></ol></details><a class="btn line" href="https://github.com/keerthi-2426/SAFESHIELD">View code</a></article>
+    <article class="card"><video controls preload="none" poster="videos/ai-catcher.jpg" src="videos/ai-catcher.mp4"></video><h4>Smart Surveillance</h4><p>Watches live video, detects people entering a marked area and flags fights, then raises an alert and saves evidence.</p><small><strong>Tech:</strong> Python, YOLOv8, OpenCV, PyTorch, NumPy</small><details><summary>How it works</summary><p><strong>Problem:</strong> Watching camera feeds by hand is tiring and events get missed.</p><ol><li>The system reads a live camera feed.</li><li>YOLOv8 finds and tracks people and their body points.</li><li>Staying inside a drawn area for 2 seconds counts as intrusion.</li><li>A fight model and movement rules flag possible fights.</li><li>It sounds an alarm, saves evidence clips and logs events to a dashboard.</li></ol></details><a class="btn line" href="https://github.com/keerthi-2426/AI_CATCHER">View code</a></article>
+    <article class="card"><video controls preload="none" poster="videos/bonvoyage.jpg" src="videos/bonvoyage.mp4"></video><h4>Bonvoyage</h4><p>A travel planner that builds itineraries and answers questions from uploaded travel documents.</p><small><strong>Tech:</strong> React, Vite, Python, FastAPI, LangGraph, DeepSeek, TF-IDF, PyPDF</small><details><summary>How it works</summary><p><strong>Problem:</strong> Trip plans and travel documents are spread across many places.</p><ol><li>The user enters a destination, dates, budget and interests to get a plan.</li><li>The user can upload travel PDFs.</li><li>Each question is routed to general knowledge, the documents, or both.</li><li>TF-IDF search finds the matching parts of the documents.</li></ol></details><a class="btn line" href="https://github.com/keerthi-2426/Bonvoage">View code</a></article>
+  </div>
+</section>
+
+<section id="skills">
+  <h3>Skills and certificates</h3>
+  <ul class="tags"><li>Python</li><li>SQL</li><li>LLMs</li><li>RAG</li><li>Agentic AI</li><li>MCP</li><li>Prompt engineering</li><li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>FastAPI</li><li>Flask</li><li>Streamlit</li><li>ChromaDB</li><li>Computer vision</li><li>YOLOv8</li><li>OpenCV</li><li>Git</li></ul>
+  <div class="grid two">
+    <article class="card"><a href="certificates/google-badges.jpg" target="_blank"><img class="cert" src="certificates/google-badges.jpg" alt="Google Cloud Gen AI completion badges"></a><h4>Generative AI Leader learning path</h4><p>Five Google Cloud completion badges, August 2026<br><a href="https://www.skills.google/public_profiles/2fc046ad-fd8b-4e64-9bed-956dfda9e392">Verify badges</a></p></article>
+    <article class="card"><a href="certificates/ibm.jpg" target="_blank"><img class="cert" src="certificates/ibm.jpg" alt="IBM certificate"></a><h4>Deep Learning with TensorFlow</h4><p>IBM, Cognitive Class, August 2026<br><a href="https://courses.cognitiveclass.ai/certificates/4756b82e47284f76931ae4138060b94a">Verify certificate</a></p></article>
+    <article class="card"><a href="certificates/diploma.jpg" target="_blank"><img class="cert" src="certificates/diploma.jpg" alt="Diploma in IT certificate"></a><h4>Diploma in IT Program</h4><p>Java and C++, CAD Design Training Services, 2024 to 2025<br><a href="certificates/diploma-subjects.jpg" target="_blank">View subjects</a></p></article>
+    <article class="card"><a href="certificates/python.jpg" target="_blank"><img class="cert" src="certificates/python.jpg" alt="Python training certificate"></a><h4>Python Training</h4><p>ConnectedCore Technology Solutions, November 2024</p></article>
+    <article class="card"><a href="certificates/confcall.jpg" target="_blank"><img class="cert" src="certificates/confcall.jpg" alt="Conf Call 26 certificate"></a><h4>Research paper presentation</h4><p>Presented “Yuno AI: A Secure Pre-Prompt Framework for Preventing Sensitive Data Leakage and Malicious Code in AI-Assisted Development” at Conf Call ’26, April 2026</p></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Contact me</h3>
+  <p>I am open to AI Engineer roles.</p>
+  <a class="btn" href="mailto:keerthikreethi2404@gmail.com">Email me</a>
+  <a class="btn line" href="https://github.com/keerthi-2426">GitHub: keerthi-2426</a>
+  <a class="btn line" href="https://linkedin.com/in/keerthiga2404">LinkedIn: keerthiga2404</a>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

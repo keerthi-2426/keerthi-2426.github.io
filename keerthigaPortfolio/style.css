@@ -1,0 +1,44 @@
+:root{--bg:#f7faff;--blue:#1456d9;--text:#0d1b35;--soft:#4a5a78;--glass:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;color-scheme:light}
+body{background:radial-gradient(circle at 80% 10%,#d6e6ff,transparent 45%),var(--bg);color:var(--text);font:17px/1.65 Figtree,sans-serif}
+h1,h2,h3,h4,nav>a{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid #1456d9;outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 6vw;background:rgba(255,255,255,.9);backdrop-filter:blur(12px)}
+nav div{display:flex;gap:18px}
+main{max-width:1050px;margin:auto;padding:0 24px}
+header{min-height:85vh;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+header>div{flex:1 1 320px}
+h1{font-size:clamp(3rem,10vw,6.5rem)}
+h2{font-size:1.6rem;color:var(--blue);margin:10px 0}
+header img{width:min(320px,80vw);aspect-ratio:4/5;object-fit:cover;border-radius:160px 160px 16px 16px;border:2px solid var(--blue)}
+section{padding:80px 0;scroll-margin-top:40px}
+h3{font-size:2.4rem;margin-bottom:16px}
+.btn{display:inline-block;margin-top:22px;padding:11px 22px;border-radius:30px;background:var(--blue);color:#fff;font-weight:600;border:1px solid var(--blue)}
+.line{background:none;color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.card{position:relative;padding:26px;background:var(--glass);border:1px solid #cfdcf5;border-radius:16px;backdrop-filter:blur(10px)}
+.card p,.card small{display:block;color:var(--soft);margin-top:10px}
+.todo{border-left:3px solid var(--blue);padding-left:12px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{padding:6px 16px;border:1px solid var(--blue);border-radius:30px}
+/* red box that draws itself around each card */
+.draw::after{content:"";position:absolute;inset:-1px;border:2px solid var(--blue);border-radius:16px;pointer-events:none;animation:draw .9s ease forwards}
+@keyframes draw{from{clip-path:inset(0 100% 100% 0)}60%{clip-path:inset(0 0 0 0);opacity:1}to{clip-path:inset(0);opacity:.25}}
+#cursor{position:fixed;left:0;top:0;z-index:9;pointer-events:none;opacity:0;transition:transform .25s ease-out,opacity .3s}
+#cursor::before{content:"";display:block;width:16px;height:20px;background:var(--blue);clip-path:polygon(0 0,100% 65%,45% 68%,25% 100%)}
+#cursor span{margin-left:14px;padding:2px 10px;border-radius:12px;background:var(--blue);color:#fff;font-size:13px;font-weight:600}
+@media (prefers-reduced-motion:reduce){#cursor{display:none}.draw::after{animation:none;opacity:.25}html{scroll-behavior:auto}}
+
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;margin-bottom:16px}
+
+.cert{width:100%;height:220px;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:16px}
+.card p a{text-decoration:underline}
+
+.line{background:none;color:var(--blue)}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--blue);font-weight:600}
+details ol{margin:10px 0 0 20px;color:var(--soft)}
+.grid{align-items:start}
